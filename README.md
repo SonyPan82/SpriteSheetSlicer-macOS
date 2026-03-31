@@ -19,7 +19,7 @@
 
 ## Download
 
-**[⬇ Download SpriteSheetSlicer-macOS-arm64.zip](SpriteSheetSlicer-macOS-arm64.zip)**
+**[⬇ Download SpriteSheetSlicer-macOS-arm64.zip]([SpriteSheetSlicer-macOS-arm64.zip](https://github.com/SonyPan82/SpriteSheetSlicer-macOS/releases/tag/release))**
 
 > Unzip, drag to Applications, and double-click to launch.
 >
